@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:block",
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                { "type": "minecraft:item", "name": "dafeiyu_and_friends:claude_plushie" }
+            ],
+            "conditions": [
+                { "condition": "minecraft:survives_explosion" }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "dafeiyu_and_friends:block/plushie/plushie_thin",
+    "textures": {
+        "0": "dafeiyu_and_friends:block/plushie/gemini",
+        "particle": "dafeiyu_and_friends:block/plushie/gemini"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=north": { "model": "dafeiyu_and_friends:block/plushie/kimi_plushie" },
+        "facing=east": { "model": "dafeiyu_and_friends:block/plushie/kimi_plushie", "y": 90 },
+        "facing=south": { "model": "dafeiyu_and_friends:block/plushie/kimi_plushie", "y": 180 },
+        "facing=west": { "model": "dafeiyu_and_friends:block/plushie/kimi_plushie", "y": 270 }
+    }
+}
